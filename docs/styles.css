@@ -516,6 +516,7 @@ h3 {
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.94));
   display: grid;
   gap: 0.55rem;
+  align-content: start;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -574,6 +575,7 @@ h3 {
 
 .carousel-shell {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 
